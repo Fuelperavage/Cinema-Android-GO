@@ -1,3 +1,4 @@
+
 # 🎬 Cinema Go
 
 ### Your Cinema. Your Choice. Your Experience.
